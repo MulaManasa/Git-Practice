@@ -1,0 +1,177 @@
+$ history
+    1  git--version
+    2  GIT --VERSION
+    3  git --version
+    4  git init
+    5  git add .
+    6  cd Desktop
+    7  mkdir task-tracker
+    8  cd task-tracker
+    9  cd Desktop
+   10  mkdir First Project
+   11  cd First Project
+   12  mkdir first-project
+   13  cd first-project
+   14  git init
+   15  echo "# Task Tracker Project" > README.md
+   16  echo "# first project Project" > README.md
+   17  ls
+   18  git status
+   19  git commit -m "Initial commit with README"
+   20  git config --global user.name "Manasa Mula"
+   21  git config --global user.email "manasamula00@gmail.com"
+   22  git config --list
+   23  git commit -m "Initial commit with README"
+   24  git add README.md
+   25  git commit -m "Initial commit with README"
+   26  touch app.py
+   27  git add app.py
+   28  git commit -m "Add basic task tracker functions"
+   29  git branch feature-delete-task
+   30  git checkout feature-delete-task
+   31  git add app.py
+   32  git commit -m "Add delete task feature"
+   33  git checkout main
+   34  git merge feature-delete-task
+   35  rm-rf
+   36  rm-rf*
+   37  rm-rf
+   38  git rm -r *
+   39  git commit -m "Remove all files"
+   40  mkdir first-project
+   41  cd first-project
+   42  mkdir first-project
+   43  cd first-project
+   44  git init
+   45  git config --global user.name "Manasa Goud"
+   46  git config --global user.email "manasamula00@gmail.com"
+   47  echo "# Task Tracker App" > README.md
+   48  git add README.md
+   49  git commit -m "Initial commit with README"
+   50  git status
+   51  echo "# first project Project" > README.md
+   52  git add README.md
+   53  git commit -m "Initial commit with README"
+   54  git status
+   55  mkdir first-project
+   56  cd first-project
+   57  mkdir first-project
+   58  mkdir my-firstproject
+   59  cd my-firstproject
+   60  git init
+   61  git config --global user.name "Manasa Goud"
+   62  git config --global user.email "your_email@example.com"
+   63  git config --global user.name "Manasa Goud"
+   64  echo "# Task Tracker App" > README.md
+   65  git add README.md
+   66  git commit -m "Initial commit with README"
+   67  git status
+   68  git---version
+   69  git --version
+   70  ls
+   71  chmod 400 "ManuGoud.pem"
+   72  ssh -i "ManuGoud.pem" ec2-user@ec2-54-234-31-93.compute-1.amazonaws.com
+   73  ls
+   74  chmod 400 "ManuGoud.pem"
+   75  ssh -i "ManuGoud.pem" ec2-user@ec2-34-224-223-158.compute-1.amazonaws.com
+   76  cat folder1
+   77  ls
+   78  touch file1
+   79  ll
+   80  chmod 700 1-greet.sh
+   81  ./1-greet.sh
+   82  ./5-greet.sh
+   83  chmod 700 5-greet.sh
+   84  chmod 700 5-sum_return.py
+   85  ./5-sum_return.py
+   86  chmod 700 5-greet.sh
+   87  chmod 700 5-sum_return.py
+   88  ./5-sum_return.py
+   89  aws
+   90  aws --version
+   91  chmod 400 "Server.pem"
+   92  ec2-3-87-119-145.compute-1.amazonaws.com
+   93  ssh -i "Server.pem" ec2-user@ec2-3-87-119-145.compute-1.amazonaws.com
+   94  chmod 400 "Server.pem"
+   95  ssh -i "Server.pem" ec2-user@ec2-3-87-119-145.compute-1.amazonaws.com
+   96  clear
+   97  chmod 400 "ManuGoud.pem"
+   98  ssh -i "ManuGoud.pem" ec2-user@ec2-18-215-146-65.compute-1.amazonaws.com
+   99  ssh -i "ManuGoud.pem" ec2-user@ec2-18-215-146-65.compute-1.amazonaws.com
+  100  18.207.155.79
+  101  clear
+  102  chmod 400 "myserver.pem"
+  103  ssh -i "myserver.pem" ec2-user@ec2-18-207-155-79.compute-1.amazonaws.com
+  104  cd desktop
+  105  mkdir Git-Practice
+  106  cd Git-Practice
+  107  touch Git
+  108  cd Git
+  109  cd desktop
+  110  mkdir Git-Practice
+  111  cd Git-Practice
+  112  touch Git
+  113  touch git.text
+  114  cd git
+  115  cat f1
+  116  git init
+  117  git status
+  118  git add .
+  119  git commmit -m "manasa commit"
+  120  git config --global user.name "Your Name"
+  121  config --global user.name "Manasa"
+  122  git config --global user.name "Manasa"
+  123  git config --global user.email "manasa1123@gmail.com"
+  124  git init
+  125  git status
+  126  git add .
+  127  git commit -m "Initial commit"
+  128  git log
+  129  git branch feature-branch
+  130  git checkout feature-branch
+  131  git checkout feature-branch
+  132  git checkout main
+  133  git remote add origin <https://github.com/MulaManasa/Git-Practice.git>
+  134  git remote add origin https://github.com/MulaManasa/Git-Practice.git
+  135  git remote -v
+  136  git push -u origin main
+  137  git push -u origin feature-branch
+  138  git pull origin main
+  139  history
+
+
+# Configure Git
+git config --global user.name "Your Name"
+git config --global user.email "yourmail@example.com"
+
+# Create a repository
+git init
+
+# Check status
+git status
+
+# Add files
+git add .
+
+# Commit changes
+git commit -m "Initial commit"
+
+# View commit history
+git log
+
+# Create and switch branches
+git branch feature-branch
+git checkout feature-branch
+
+# Merge branches
+git checkout main
+git merge feature-branch
+
+# Connect to GitHub
+git remote add origin <repository-url>
+
+# Push code to GitHub
+git push -u origin main
+
+# Pull latest changes
+git pull origin main
